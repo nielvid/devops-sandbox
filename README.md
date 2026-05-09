@@ -133,6 +133,6 @@ make simulate ENV=env-xxxx MODE=recover
 
 ## Known limitations
 
-- The sample app is a simple Flask demo service.
+- The sample app is a simple FastAPI demo service.
 - Crash recovery uses `docker restart` and may not preserve application state.
 - The platform assumes a single Linux host and host-local port mapping.
