@@ -1,6 +1,6 @@
 # DevOps Sandbox Platform
 
-A self-service mini platform for short-lived isolated environments, app deployment, outage simulation, health monitoring, and automatic cleanup.
+A self-service mini temporary platform for short-lived isolated environments, app deployment, outage simulation, health monitoring, and automatic cleanup.
 
 ## Architecture
 
